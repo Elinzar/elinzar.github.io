@@ -23,7 +23,6 @@
     <a class="brand" href="#top">Kevin Viera<span class="dot">.</span></a>
     <nav class="nav">
       <a href="#work">Trabajo</a>
-      <a href="#notes">Notas</a>
       <a href="#how">Cómo trabajo</a>
       <a href="#about">Sobre mí</a>
       <a href="mailto:kevin.nicolas.viera@gmail.com">Contacto</a>
@@ -54,7 +53,6 @@
       <li><strong>5/5</strong><span>proyecto final UTEC</span></li>
       <li><strong>3</strong><span>cadenas hoteleras en producción</span></li>
       <li><strong>66</strong><span>paths OpenAPI en Cashier</span></li>
-      <li><strong>+42%</strong><span>prefill Vulkan en llama.cpp</span></li>
     </ul>
   </div>
 </section>
@@ -144,33 +142,10 @@
   </div>
 </section>
 
-<section id="notes" class="section">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-num">03</span>
-      <h2>Notas técnicas</h2>
-    </div>
-    <div class="grid grid-2">
-      <article class="card note">
-        <p class="note-k">Dataset · Testing</p>
-        <h3>Un dataset de prueba de extractos bancarios con 26 trampas</h3>
-        <p>Tres bancos ficticios que exportan el mismo libro en tres formatos (XLSX, PDF, CSV): 267 movimientos con trampas de parsing deliberadas, ground truth y 64 checks que releen los archivos desde disco. Construido para probar un agente contable.</p>
-        <p class="plinks"><a href="https://github.com/Elinzar/accounting-test-data" target="_blank" rel="noopener">Repositorio <span class="arr">↗</span></a></p>
-      </article>
-      <article class="card note">
-        <p class="note-k">C++ · Vulkan · llama.cpp</p>
-        <h3>llama.cpp en Vulkan: +42% de prefill</h3>
-        <p>Buffers host pinned vía mlock en el backend Vulkan (con tope de seguridad de 20 GB), setrlimit del lado del servidor para memlock, y <code>--slot-prompt-similarity 0.0</code> para desbloquear la reutilización de KV cache (21× a 80K tokens). También rastreé por qué el prefetch MoE genérico retrocedía 4× en RDNA1.</p>
-        <p class="plinks"><a href="https://github.com/Elinzar/llama.cpp-prefetch/tree/prefill-weight-staging-bench" target="_blank" rel="noopener">Rama <span class="arr">↗</span></a></p>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section id="how" class="section">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">04</span>
+      <span class="sec-num">03</span>
       <h2>Cómo trabajo</h2>
     </div>
     <ol class="steps">
@@ -187,7 +162,7 @@
   <div class="wrap about-grid">
     <div>
       <div class="sec-head">
-        <span class="sec-num">05</span>
+        <span class="sec-num">04</span>
         <h2>Sobre mí</h2>
       </div>
       <p>Soy ingeniero Gen AI y vivo en Maldonado, Uruguay. Diseño y construyo la capa que hace funcionar a los agentes — system instructions, tool schemas, skills, compactación de contexto, subagentes, servidores MCP — y entrego los productos que corren encima.</p>

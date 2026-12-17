@@ -23,7 +23,6 @@
     <a class="brand" href="#top">Kevin Viera<span class="dot">.</span></a>
     <nav class="nav">
       <a href="#work">Work</a>
-      <a href="#notes">Notes</a>
       <a href="#how">How I work</a>
       <a href="#about">About</a>
       <a href="mailto:kevin.nicolas.viera@gmail.com">Contact</a>
@@ -54,7 +53,6 @@
       <li><strong>5/5</strong><span>UTEC final project</span></li>
       <li><strong>3</strong><span>hotel chains in production</span></li>
       <li><strong>66</strong><span>OpenAPI paths in Cashier</span></li>
-      <li><strong>+42%</strong><span>llama.cpp Vulkan prefill</span></li>
     </ul>
   </div>
 </section>
@@ -144,33 +142,10 @@
   </div>
 </section>
 
-<section id="notes" class="section">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-num">03</span>
-      <h2>Technical notes</h2>
-    </div>
-    <div class="grid grid-2">
-      <article class="card note">
-        <p class="note-k">Dataset · Testing</p>
-        <h3>A bank-statement test dataset with 26 traps</h3>
-        <p>Three fictitious banks exporting the same ledger in three formats (XLSX, PDF, CSV): 267 movements with deliberate parsing traps, a ground truth and 64 checks that re-read the files from disk. Built to test an accounting agent.</p>
-        <p class="plinks"><a href="https://github.com/Elinzar/accounting-test-data" target="_blank" rel="noopener">Repository <span class="arr">↗</span></a></p>
-      </article>
-      <article class="card note">
-        <p class="note-k">C++ · Vulkan · llama.cpp</p>
-        <h3>llama.cpp on Vulkan: +42% prefill</h3>
-        <p>Pinned host buffers via mlock in the Vulkan backend (with a 20 GB safety cap), server-side setrlimit for memlock, and <code>--slot-prompt-similarity 0.0</code> to unlock KV cache reuse (21× at 80K tokens). Also traced why the generic MoE prefetch regressed 4× on RDNA1.</p>
-        <p class="plinks"><a href="https://github.com/Elinzar/llama.cpp-prefetch/tree/prefill-weight-staging-bench" target="_blank" rel="noopener">Branch <span class="arr">↗</span></a></p>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section id="how" class="section">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">04</span>
+      <span class="sec-num">03</span>
       <h2>How I work</h2>
     </div>
     <ol class="steps">
@@ -187,7 +162,7 @@
   <div class="wrap about-grid">
     <div>
       <div class="sec-head">
-        <span class="sec-num">05</span>
+        <span class="sec-num">04</span>
         <h2>About</h2>
       </div>
       <p>I am a Gen AI engineer based in Maldonado, Uruguay. I design and build the layer that makes agents work — system instructions, tool schemas, skills, context compaction, subagents, MCP servers — and I ship the products that run on top of it.</p>

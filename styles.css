@@ -258,3 +258,15 @@ h3 { font-size: 1.12rem; margin: 0 0 8px 0; letter-spacing: -0.01em; font-weight
   html { scroll-behavior: auto; }
   .project, .btn { transition: none; }
 }
+
+/* ---------- language switch ---------- */
+.lang {
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 9px;
+}
+.lang:hover { color: var(--text); border-color: var(--border-strong); text-decoration: none; }

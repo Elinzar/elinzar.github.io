@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kevin Viera — Ingeniero Gen AI</title>
+<meta name="description" content="Kevin Viera — ingeniero Gen AI. Servidores MCP, agent harnesses (skills, subagentes, compactación de contexto, orquestación de herramientas) y los productos full-stack que corren sobre ellos.">
+<meta property="og:title" content="Kevin Viera — Ingeniero Gen AI">
+<meta property="og:description" content="Construyo el harness alrededor del modelo: servidores MCP, skills, subagentes, compactación de contexto y orquestación de herramientas — más los productos full-stack que corren sobre ellos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elinzar.github.io/es/">
+<meta name="theme-color" content="#0a0b0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236c9cff'/%3E%3Cpath d='M9 7h4v8l7-8h5l-8 9 8 9h-5l-7-8v8H9z' fill='%230a0b0f'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://elinzar.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://elinzar.github.io/">
+<link rel="alternate" hreflang="es" href="https://elinzar.github.io/es/">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">Kevin Viera<span class="dot">.</span></a>
+    <nav class="nav">
+      <a href="#work">Trabajo</a>
+      <a href="#notes">Notas</a>
+      <a href="#how">Cómo trabajo</a>
+      <a href="#about">Sobre mí</a>
+      <a href="mailto:kevin.nicolas.viera@gmail.com">Contacto</a>
+    </nav>
+    <a class="lang" href="../" hreflang="en" title="Read in English">EN</a>
+    <a class="btn btn-sm" href="../cv/Kevin_Viera_CV_ES.pdf" target="_blank" rel="noopener">CV <span class="arr">↓</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Ingeniero Gen AI · Maldonado, Uruguay · UTC−3</p>
+    <h1>Construyo el harness<br>alrededor del modelo.</h1>
+    <p class="lead">
+      Servidores MCP, skills de agente, subagentes, compactación de contexto y orquestación
+      de herramientas — más los productos full-stack que corren sobre eso.
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#work">Ver el trabajo</a>
+      <a class="btn" href="../cv/Kevin_Viera_CV_ES.pdf" target="_blank" rel="noopener">CV Español <span class="arr">↓</span></a>
+      <a class="btn" href="../cv/Kevin_Viera_CV_EN.pdf" target="_blank" rel="noopener">CV English <span class="arr">↓</span></a>
+      <a class="btn" href="https://github.com/Elinzar" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/kevin-viera-9b5629268/" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
+    </div>
+    <ul class="stats">
+      <li><strong>5/5</strong><span>proyecto final UTEC</span></li>
+      <li><strong>3</strong><span>cadenas hoteleras en producción</span></li>
+      <li><strong>66</strong><span>paths OpenAPI en Cashier</span></li>
+      <li><strong>+42%</strong><span>prefill Vulkan en llama.cpp</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="what" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>Qué construyo</h2>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>Agent harness</h3>
+        <p>System instructions, tool schemas, autoría de skills, compactación de contexto, subagentes y routing de modelos. La plomería que convierte a un modelo en un agente que termina trabajo.</p>
+      </article>
+      <article class="card">
+        <h3>Servidores MCP</h3>
+        <p>Python y FastMCP sobre stdio: exponer herramientas reales a Claude frente a sistemas reales — Elasticsearch, MongoDB, Docker.</p>
+      </article>
+      <article class="card">
+        <h3>Entrega full-stack</h3>
+        <p>Angular + .NET en producción; Kotlin Multiplatform + Cloudflare Workers. Contract-first: OpenAPI, ADRs, delivery ledger y definición de terminado.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>Trabajo seleccionado</h2>
+    </div>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>MCP Anomaly Detection Framework</h3>
+        <span class="badge badge-accent">Proyecto final UTEC · 5/5</span>
+      </div>
+      <p>Un servidor MCP en Python (FastMCP) que expone herramientas de configuración y consulta a Claude por transporte stdio, frente a un pipeline de detección de anomalías: ingesta con Logstash, almacenamiento en Elasticsearch + MongoDB, detección Z-Score / IQR y perfiles Docker Compose para testing y stress testing. Calificación 5/5 — el único proyecto de su semestre con la nota máxima.</p>
+      <ul class="tags"><li>Python</li><li>FastMCP</li><li>MCP</li><li>Claude</li><li>Elasticsearch</li><li>MongoDB</li><li>Docker Compose</li></ul>
+      <p class="plinks"><a href="https://github.com/LucasTechera/FinalProjectADF" target="_blank" rel="noopener">Repositorio <span class="arr">↗</span></a></p>
+    </article>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>Aurora</h3>
+        <span class="badge">Open source · v1.4.1</span>
+      </div>
+      <p>Un agente financiero personal de escritorio que lee extractos bancarios: campo WebGL y gráficos, texto en DOM, y un agente con tool calling — diez herramientas entre ledger, presentación y memoria — que señala la pantalla y explica los números, nunca encima. Host Deno, bóveda AES-GCM con el keystore del sistema, suite Playwright.</p>
+      <ul class="tags"><li>Deno</li><li>WebGL</li><li>JavaScript</li><li>Agente LLM</li><li>AES-GCM</li><li>Playwright</li></ul>
+      <p class="plinks"><a href="https://github.com/Elinzar/aurora" target="_blank" rel="noopener">Repositorio <span class="arr">↗</span></a></p>
+    </article>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>Cashier</h3>
+        <span class="badge">Privado · en desarrollo</span>
+      </div>
+      <p>Un producto de punto de venta para PyMEs: cliente Kotlin Multiplatform (Android, iOS, web Wasm) con una única Compose UI, y una API en Cloudflare Workers con Hono, D1, R2 y Queues. 66 paths OpenAPI, 12 ADRs, reglas en AGENTS.md y delivery ledger; Mercado Pago OAuth PKCE, Orders API, webhooks firmados y cola offline de ventas en efectivo.</p>
+      <ul class="tags"><li>Kotlin</li><li>Compose Multiplatform</li><li>Cloudflare Workers</li><li>Hono</li><li>D1</li><li>R2</li><li>Mercado Pago</li></ul>
+      <p class="plinks muted-link">Repositorio privado — recorrido a pedido.</p>
+    </article>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>SpaConnect.net</h3>
+        <span class="badge">Producción · Santos Code</span>
+      </div>
+      <p>Una plataforma estilo Uber que conecta hoteles de Punta del Este con masajistas. Construida de cero a producción como full-stack developer: frontend Angular, backend .NET con ABP.io, desplegada en Azure, Google Cloud y Firebase. En vivo con Trump Tower, Hyatt Centric y Aloft Hotels.</p>
+      <ul class="tags"><li>Angular</li><li>.NET</li><li>ABP.io</li><li>Azure</li><li>Google Cloud</li><li>Firebase</li></ul>
+      <p class="plinks"><a href="https://spaconnect.net" target="_blank" rel="noopener">spaconnect.net <span class="arr">↗</span></a></p>
+    </article>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>Bungalow Suizo</h3>
+        <span class="badge">Cliente · en vivo</span>
+      </div>
+      <p>Sitio web de un restaurante suizo en Punta del Este: WordPress en producción con una réplica local en Docker mantenida con WP-CLI, fotografía y edición de carta, y una demo SPA desplegada en Cloudflare Pages.</p>
+      <ul class="tags"><li>WordPress</li><li>WP-CLI</li><li>Docker</li><li>Cloudflare Pages</li></ul>
+      <p class="plinks">
+        <a href="https://www.bungalowsuizo.com.uy" target="_blank" rel="noopener">bungalowsuizo.com.uy <span class="arr">↗</span></a>
+        <a href="https://bungalow-suizo-demo.pages.dev" target="_blank" rel="noopener">demo <span class="arr">↗</span></a>
+      </p>
+    </article>
+  </div>
+</section>
+
+<section id="notes" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>Notas técnicas</h2>
+    </div>
+    <div class="grid grid-2">
+      <article class="card note">
+        <p class="note-k">Dataset · Testing</p>
+        <h3>Un dataset de prueba de extractos bancarios con 26 trampas</h3>
+        <p>Tres bancos ficticios que exportan el mismo libro en tres formatos (XLSX, PDF, CSV): 267 movimientos con trampas de parsing deliberadas, ground truth y 64 checks que releen los archivos desde disco. Construido para probar un agente contable.</p>
+        <p class="plinks"><a href="https://github.com/Elinzar/accounting-test-data" target="_blank" rel="noopener">Repositorio <span class="arr">↗</span></a></p>
+      </article>
+      <article class="card note">
+        <p class="note-k">C++ · Vulkan · llama.cpp</p>
+        <h3>llama.cpp en Vulkan: +42% de prefill</h3>
+        <p>Buffers host pinned vía mlock en el backend Vulkan (con tope de seguridad de 20 GB), setrlimit del lado del servidor para memlock, y <code>--slot-prompt-similarity 0.0</code> para desbloquear la reutilización de KV cache (21× a 80K tokens). También rastreé por qué el prefetch MoE genérico retrocedía 4× en RDNA1.</p>
+        <p class="plinks"><a href="https://github.com/Elinzar/llama.cpp-prefetch/tree/prefill-weight-staging-bench" target="_blank" rel="noopener">Rama <span class="arr">↗</span></a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>Cómo trabajo</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>Specs antes que código.</strong> Un cambio de comportamiento empieza como contrato y fixtures; las decisiones van a ADRs.</li>
+      <li><strong>Evidencia antes de «terminado».</strong> Un delivery ledger registra hecho, bloqueado, diferido y no verificado — hecho cita un commit y un chequeo.</li>
+      <li><strong>Reglas para humanos y agentes.</strong> Cada repo lleva un AGENTS.md: los no negociables que un cambio tiene que respetar.</li>
+      <li><strong>Contratos, después límites.</strong> Plata en unidades mínimas enteras, aislamiento de tenant en cada query, sin god files, migraciones forward-only.</li>
+      <li><strong>AI-native, no AI-driven.</strong> Los agentes de código hacen mucho de la escritura. El spec, el review, los tests y la verificación son míos.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap about-grid">
+    <div>
+      <div class="sec-head">
+        <span class="sec-num">05</span>
+        <h2>Sobre mí</h2>
+      </div>
+      <p>Soy ingeniero Gen AI y vivo en Maldonado, Uruguay. Diseño y construyo la capa que hace funcionar a los agentes — system instructions, tool schemas, skills, compactación de contexto, subagentes, servidores MCP — y entrego los productos que corren encima.</p>
+      <p>Empecé en software de producción: en Santos Code llevé SpaConnect.net de cero a una plataforma viva usada por hoteles, trabajando bajo un arquitecto senior en Angular, .NET y ABP.io. Hoy construyo Cashier, un producto POS, y Aurora, un agente financiero personal open source, los dos con la misma disciplina contract-first.</p>
+      <p>Inglés C1 (CAE). Disponible full-time, remoto (UTC−3).</p>
+      <p class="plinks"><a href="mailto:kevin.nicolas.viera@gmail.com">kevin.nicolas.viera@gmail.com</a></p>
+    </div>
+    <aside class="side">
+      <p class="note-k">Stack</p>
+      <ul class="chips">
+        <li>Python</li><li>TypeScript</li><li>C# / .NET</li><li>Kotlin</li><li>Angular</li>
+        <li>FastMCP</li><li>Cloudflare Workers</li><li>D1</li><li>R2</li><li>Docker</li>
+        <li>Azure</li><li>Google Cloud</li><li>Firebase</li><li>Elasticsearch</li>
+        <li>MongoDB</li><li>Postgres</li><li>Deno</li><li>WebGL</li>
+      </ul>
+      <p class="note-k mt">Contacto</p>
+      <ul class="plain-links">
+        <li><a href="mailto:kevin.nicolas.viera@gmail.com">kevin.nicolas.viera@gmail.com</a></li>
+        <li><a href="https://wa.me/59892304050" target="_blank" rel="noopener">WhatsApp +598 92 304 050</a></li>
+        <li><a href="https://www.linkedin.com/in/kevin-viera-9b5629268/" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a></li>
+        <li><a href="https://github.com/Elinzar" target="_blank" rel="noopener">github.com/Elinzar <span class="arr">↗</span></a></li>
+        <li><a href="../cv/Kevin_Viera_CV_ES.pdf" target="_blank" rel="noopener">CV Español (PDF) <span class="arr">↓</span></a></li>
+        <li><a href="../cv/Kevin_Viera_CV_EN.pdf" target="_blank" rel="noopener">CV English (PDF) <span class="arr">↓</span></a></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Kevin Viera</span>
+    <span>Hecho con specs, contratos y un delivery ledger.</span>
+    <a href="https://github.com/Elinzar/elinzar.github.io" target="_blank" rel="noopener">Código <span class="arr">↗</span></a>
+  </div>
+</footer>
+
+</body>
+</html>

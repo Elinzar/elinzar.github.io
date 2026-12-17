@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kevin Viera — Gen AI Engineer</title>
+<meta name="description" content="Kevin Viera — Gen AI engineer. MCP servers, agent harnesses (skills, subagents, context compaction, tool orchestration) and the full-stack products that run on them.">
+<meta property="og:title" content="Kevin Viera — Gen AI Engineer">
+<meta property="og:description" content="I build the harness around the model: MCP servers, agent skills, subagents, context compaction and tool orchestration — plus the full-stack products that run on them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elinzar.github.io/">
+<meta name="theme-color" content="#0a0b0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236c9cff'/%3E%3Cpath d='M9 7h4v8l7-8h5l-8 9 8 9h-5l-7-8v8H9z' fill='%230a0b0f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">Kevin Viera<span class="dot">.</span></a>
+    <nav class="nav">
+      <a href="#work">Work</a>
+      <a href="#notes">Notes</a>
+      <a href="#how">How I work</a>
+      <a href="#about">About</a>
+      <a href="mailto:kevin.nicolas.viera@gmail.com">Contact</a>
+    </nav>
+    <a class="btn btn-sm" href="cv/Kevin_Viera_CV.pdf" target="_blank" rel="noopener">CV <span class="arr">↓</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Gen AI engineer · Maldonado, Uruguay · UTC−3</p>
+    <h1>I build the harness<br>around the model.</h1>
+    <p class="lead">
+      MCP servers, agent skills, subagents, context compaction and tool orchestration —
+      plus the full-stack products that run on them.
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#work">See the work</a>
+      <a class="btn" href="cv/Kevin_Viera_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a class="btn" href="https://github.com/Elinzar" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/kevin-viera-9b5629268/" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
+    </div>
+    <ul class="stats">
+      <li><strong>5/5</strong><span>UTEC final project</span></li>
+      <li><strong>3</strong><span>hotel chains in production</span></li>
+      <li><strong>66</strong><span>OpenAPI paths in Cashier</span></li>
+      <li><strong>+42%</strong><span>llama.cpp Vulkan prefill</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="what" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>What I build</h2>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>Agent harness</h3>
+        <p>System instructions, tool schemas, skill authoring, context compaction, subagents and model routing. The plumbing that turns a model into an agent that finishes work.</p>
+      </article>
+      <article class="card">
+        <h3>MCP servers</h3>
+        <p>Python and FastMCP over stdio: exposing real tools to Claude in front of real systems — Elasticsearch, MongoDB, Docker.</p>
+      </article>
+      <article class="card">
+        <h3>Full-stack delivery</h3>
+        <p>Angular + .NET in production; Kotlin Multiplatform + Cloudflare Workers. Contract-first: OpenAPI, ADRs, a delivery ledger and a definition of done.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>Selected work</h2>
+    </div>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>MCP Anomaly Detection Framework</h3>
+        <span class="badge badge-accent">UTEC final project · 5/5</span>
+      </div>
+      <p>An MCP server in Python (FastMCP) exposing configuration and query tools to Claude over stdio transport, in front of an anomaly detection pipeline: Logstash ingestion, Elasticsearch + MongoDB storage, Z-Score / IQR detection, Docker Compose profiles for testing and stress testing. Graded 5/5 — the only project in its semester to receive the top grade.</p>
+      <ul class="tags"><li>Python</li><li>FastMCP</li><li>MCP</li><li>Claude</li><li>Elasticsearch</li><li>MongoDB</li><li>Docker Compose</li></ul>
+      <p class="plinks"><a href="https://github.com/LucasTechera/FinalProjectADF" target="_blank" rel="noopener">Repository <span class="arr">↗</span></a></p>
+    </article>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>Aurora</h3>
+        <span class="badge">Open source · v1.4.1</span>
+      </div>
+      <p>A desktop personal finance agent that reads bank statements: a WebGL field and charts, DOM text, and an agent with eight tools that points at the screen and explains the numbers — never over them. Deno host, AES-GCM vault under the OS keystore, Playwright suite.</p>
+      <ul class="tags"><li>Deno</li><li>WebGL</li><li>JavaScript</li><li>LLM agent</li><li>AES-GCM</li><li>Playwright</li></ul>
+      <p class="plinks"><a href="https://github.com/Elinzar/aurora" target="_blank" rel="noopener">Repository <span class="arr">↗</span></a></p>
+    </article>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>Cashier</h3>
+        <span class="badge">Private · in development</span>
+      </div>
+      <p>A point-of-sale product for small businesses: Kotlin Multiplatform client (Android, iOS, web Wasm) sharing one Compose UI, and a Cloudflare Workers API with Hono, D1, R2 and Queues. 66 OpenAPI paths, 12 ADRs, AGENTS.md rules and a delivery ledger; Mercado Pago OAuth PKCE, Orders API, signed webhooks, offline cash-sale queue.</p>
+      <ul class="tags"><li>Kotlin</li><li>Compose Multiplatform</li><li>Cloudflare Workers</li><li>Hono</li><li>D1</li><li>R2</li><li>Mercado Pago</li></ul>
+      <p class="plinks muted-link">Private repository — walkthrough on request.</p>
+    </article>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>SpaConnect.net</h3>
+        <span class="badge">Production · Santos Code</span>
+      </div>
+      <p>An Uber-style platform connecting hotels in Punta del Este with massage therapists. Built from zero to production as a full-stack developer: Angular frontend, .NET backend with ABP.io, deployed across Azure, Google Cloud and Firebase. Live with Trump Tower, Hyatt Centric and Aloft Hotels.</p>
+      <ul class="tags"><li>Angular</li><li>.NET</li><li>ABP.io</li><li>Azure</li><li>Google Cloud</li><li>Firebase</li></ul>
+      <p class="plinks"><a href="https://spaconnect.net" target="_blank" rel="noopener">spaconnect.net <span class="arr">↗</span></a></p>
+    </article>
+
+    <article class="project">
+      <div class="p-head">
+        <h3>Bungalow Suizo</h3>
+        <span class="badge">Client · live</span>
+      </div>
+      <p>Website for a Swiss restaurant in Punta del Este: WordPress in production with a local Docker replica maintained with WP-CLI, menu photography and editing, and an SPA demo deployed on Cloudflare Pages.</p>
+      <ul class="tags"><li>WordPress</li><li>WP-CLI</li><li>Docker</li><li>Cloudflare Pages</li></ul>
+      <p class="plinks">
+        <a href="https://www.bungalowsuizo.com.uy" target="_blank" rel="noopener">bungalowsuizo.com.uy <span class="arr">↗</span></a>
+        <a href="https://bungalow-suizo-demo.pages.dev" target="_blank" rel="noopener">demo <span class="arr">↗</span></a>
+      </p>
+    </article>
+  </div>
+</section>
+
+<section id="notes" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>Technical notes</h2>
+    </div>
+    <div class="grid grid-2">
+      <article class="card note">
+        <p class="note-k">Dataset · Testing</p>
+        <h3>A bank-statement test dataset with 26 traps</h3>
+        <p>Three fictitious banks exporting the same ledger in three formats (XLSX, PDF, CSV): 267 movements with deliberate parsing traps, a ground truth and 64 checks that re-read the files from disk. Built to test an accounting agent.</p>
+        <p class="plinks"><a href="https://github.com/Elinzar/accounting-test-data" target="_blank" rel="noopener">Repository <span class="arr">↗</span></a></p>
+      </article>
+      <article class="card note">
+        <p class="note-k">C++ · Vulkan · llama.cpp</p>
+        <h3>llama.cpp on Vulkan: +42% prefill</h3>
+        <p>Pinned host buffers via mlock in the Vulkan backend (with a 20 GB safety cap), server-side setrlimit for memlock, and <code>--slot-prompt-similarity 0.0</code> to unlock KV cache reuse (21× at 80K tokens). Also traced why the generic MoE prefetch regressed 4× on RDNA1.</p>
+        <p class="plinks"><a href="https://github.com/Elinzar/llama.cpp-prefetch/tree/prefill-weight-staging-bench" target="_blank" rel="noopener">Branch <span class="arr">↗</span></a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>How I work</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>Specs before code.</strong> A behavior change starts as a contract and fixtures; the decisions go in ADRs.</li>
+      <li><strong>Evidence before “done”.</strong> A delivery ledger records done, blocked, deferred and unverified — done cites a commit and a check.</li>
+      <li><strong>Rules for humans and agents.</strong> Every repo carries an AGENTS.md: the non-negotiables a change has to respect.</li>
+      <li><strong>Contracts, then limits.</strong> Money in integer minor units, tenant isolation in every query, no god files, forward-only migrations.</li>
+      <li><strong>AI-native, not AI-driven.</strong> Coding agents do much of the typing. The spec, the review, the tests and the verification are mine.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap about-grid">
+    <div>
+      <div class="sec-head">
+        <span class="sec-num">05</span>
+        <h2>About</h2>
+      </div>
+      <p>I am a Gen AI engineer based in Maldonado, Uruguay. I design and build the layer that makes agents work — system instructions, tool schemas, skills, context compaction, subagents, MCP servers — and I ship the products that run on top of it.</p>
+      <p>I started in production software: at Santos Code I took SpaConnect.net from zero to a live platform used by hotels, working under a senior architect in Angular, .NET and ABP.io. Today I build Cashier, a POS product, and Aurora, an open-source personal finance agent, both with the same contract-first discipline.</p>
+      <p>English C1 (CAE). Available full-time, remote (UTC−3).</p>
+      <p class="plinks"><a href="mailto:kevin.nicolas.viera@gmail.com">kevin.nicolas.viera@gmail.com</a></p>
+    </div>
+    <aside class="side">
+      <p class="note-k">Stack</p>
+      <ul class="chips">
+        <li>Python</li><li>TypeScript</li><li>C# / .NET</li><li>Kotlin</li><li>Angular</li>
+        <li>FastMCP</li><li>Cloudflare Workers</li><li>D1</li><li>R2</li><li>Docker</li>
+        <li>Azure</li><li>Google Cloud</li><li>Firebase</li><li>Elasticsearch</li>
+        <li>MongoDB</li><li>Postgres</li><li>Deno</li><li>WebGL</li>
+      </ul>
+      <p class="note-k mt">Contact</p>
+      <ul class="plain-links">
+        <li><a href="mailto:kevin.nicolas.viera@gmail.com">kevin.nicolas.viera@gmail.com</a></li>
+        <li><a href="https://wa.me/59892304050" target="_blank" rel="noopener">WhatsApp +598 92 304 050</a></li>
+        <li><a href="https://www.linkedin.com/in/kevin-viera-9b5629268/" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a></li>
+        <li><a href="https://github.com/Elinzar" target="_blank" rel="noopener">github.com/Elinzar <span class="arr">↗</span></a></li>
+        <li><a href="cv/Kevin_Viera_CV.pdf" target="_blank" rel="noopener">CV (PDF) <span class="arr">↓</span></a></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Kevin Viera</span>
+    <span>Built with specs, contracts and a delivery ledger.</span>
+    <a href="https://github.com/Elinzar/elinzar.github.io" target="_blank" rel="noopener">Source <span class="arr">↗</span></a>
+  </div>
+</footer>
+
+</body>
+</html>
